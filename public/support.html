@@ -1,4 +1,4 @@
-<!-- Legal name, email, and dates come from site.config. Edit that file, not the repeated phrases. -->
+<!-- Names, email, address, and the effective date come from site.config. -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,7 +7,7 @@
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#34483D">
   <title>Support · <!--# echo var="app_name" --></title>
-  <meta name="description" content="Support for Bookrail: delete your account, restore purchases, cancel a subscription, or import from Goodreads.">
+  <meta name="description" content="Support for the Bookrail iPhone app: delete local data, turn off Scan with Gemini, restore purchases, and cancel a subscription.">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,49 +30,48 @@
     <header class="page-intro">
       <p class="eyebrow">Help</p>
       <h1>Support</h1>
-      <p class="effective">We read every note sent to the address below.</p>
+      <p class="effective">Help for the iPhone app. There is no <!--# echo var="app_name" --> account to sign in to.</p>
     </header>
 
     <section class="contact-card">
       <h2>Email us</h2>
       <p><a class="email" href="mailto:<!--# echo var="contact_email" -->"><!--# echo var="contact_email" --></a></p>
-      <p>Use this address for app help, privacy requests, and account deletion. <!--# echo var="legal_entity" --> publishes <!--# echo var="app_name" -->.</p>
+      <p>Use this address for app help and privacy requests. <!--# echo var="legal_entity" --> operates <!--# echo var="app_name" -->. Please avoid sending unrelated personal information.</p>
       <p><!--# echo var="postal_address" --><br><!--# echo var="phone" --></p>
     </section>
 
     <h2>Common questions</h2>
 
     <details>
-      <summary>How do I delete my account?</summary>
-      <p>In the app, open <!--# echo var="deletion_path" -->. That removes the account and the shelves, progress, and notes stored with it. We finish deletion within <!--# echo var="deletion_window" -->.</p>
-      <p>You can also email <a href="mailto:<!--# echo var="contact_email" -->?subject=Delete%20my%20Bookrail%20account"><!--# echo var="contact_email" --></a> from the address on the account and ask us to delete it. Write from that address so we can tell the request is yours.</p>
-      <p>Removing the app from your phone does not delete data on our servers. Deleting the account also does not cancel an Apple or Google subscription. Cancel the subscription separately, or the store can bill you again. The full explanation is in the <a href="/privacy#deletion">privacy policy</a>.</p>
+      <summary>How do I delete my library and photos?</summary>
+      <p>Your books, progress, goals, shelves, and cropped spine photos are stored on your iPhone. <!--# echo var="app_name" --> does not keep that library in an account.</p>
+      <ul>
+        <li>Remove a spine photo in Edit Book.</li>
+        <li>Delete individual books in the app.</li>
+        <li>Remove the Home Screen widget if you added one.</li>
+        <li>Turn camera access off in iPhone Settings, under <!--# echo var="app_name" -->.</li>
+        <li>Delete the app to remove its local library. Copies can remain in a device backup, and in any shelf or receipt image you already shared.</li>
+      </ul>
+      <p>Deleting the app does not cancel an Apple subscription. The steps are in the <a href="/privacy#sharing">privacy policy</a>.</p>
+    </details>
+
+    <details>
+      <summary>How do I turn off Scan with Gemini?</summary>
+      <p>Open Scan settings in the app and turn Scan with Gemini off. It is off until you turn it on. While it is off, identification stays on your iPhone, and Spine Photo cropping does not send the photo to Gemini.</p>
+      <p>Turning it off stops later cloud scans. It does not erase a photo already sent to Google. Email <a href="mailto:<!--# echo var="contact_email" -->"><!--# echo var="contact_email" --></a> if you want us to delete anything our own systems still hold.</p>
     </details>
 
     <details>
       <summary>How do I restore purchases?</summary>
-      <p>Install <!--# echo var="app_name" -->, sign in, and open <!--# echo var="restore_path" -->. Use the same Apple ID or Google account you subscribed with, and be online when you tap restore.</p>
-      <p>If the subscription still does not appear, email <a href="mailto:<!--# echo var="contact_email" -->"><!--# echo var="contact_email" --></a> with the store you used (Apple or Google) and the approximate purchase date. Do not send a full card number. A store order number helps if you have it.</p>
+      <p>Install <!--# echo var="app_name" --> and use Restore Purchases in the app. Use the same Apple Account you subscribed with, and be online. The app checks purchase entitlements with Apple. There is no separate <!--# echo var="app_name" --> login.</p>
+      <p>If Plus still does not appear, email <a href="mailto:<!--# echo var="contact_email" -->"><!--# echo var="contact_email" --></a> with the approximate purchase date. Do not send a card number. An Apple order number helps if you have it.</p>
     </details>
 
     <details>
       <summary>How do I cancel a subscription?</summary>
-      <p><!--# echo var="app_name" --> subscriptions are auto-renewing and are billed by Apple or Google. Cancel in the store at least 24 hours before the period (or a free trial) ends. You keep access until the end of the time you already paid for.</p>
-      <ul>
-        <li><strong>iPhone or iPad:</strong> open Settings, tap your name, tap Subscriptions, tap <!--# echo var="app_name" -->, then tap Cancel.</li>
-        <li><strong>Android:</strong> open the Google Play Store, tap your profile, tap Payments and subscriptions, tap Subscriptions, tap <!--# echo var="app_name" -->, then tap Cancel.</li>
-      </ul>
-      <p>The subscription screen in the app opens those same store settings when Apple or Google provides the link. Deleting the app, or deleting your <!--# echo var="app_name" --> account, does not cancel the subscription. Refunds are requested from Apple or Google. More detail is in the <a href="/terms#subscriptions">terms of use</a>.</p>
-    </details>
-
-    <details>
-      <summary>How do I import from Goodreads?</summary>
-      <ol>
-        <li>On Goodreads, open My Books, then Import and export, then Export Library. Goodreads downloads a CSV or emails you one. If the button has moved, export a CSV of your library from your Goodreads account tools.</li>
-        <li>In <!--# echo var="app_name" -->, open <!--# echo var="import_path" -->, and choose that CSV.</li>
-        <li>Check the result. Import copies the books and reading status in the file you chose. It does not keep syncing with Goodreads, and it does not move your Goodreads login. Goodreads is a separate service.</li>
-      </ol>
-      <p>If the import fails, email <a href="mailto:<!--# echo var="contact_email" -->"><!--# echo var="contact_email" --></a> and describe what you saw. You do not need to attach the whole file unless we ask. If you do send a sample, the header row and one example line are enough.</p>
+      <p>Plus is an auto-renewing subscription billed by Apple. Cancel in your Apple Account at least 24 hours before the period, or a free trial, ends. You keep access until the end of the time you already paid for.</p>
+      <p>On iPhone: open Settings, tap your name, tap Subscriptions, tap <!--# echo var="app_name" -->, then tap Cancel.</p>
+      <p>Deleting the app does not cancel the subscription. Refunds are requested from Apple. More detail is in the <a href="/terms#subscriptions">terms of use</a>.</p>
     </details>
 
     <h2>Policies</h2>
