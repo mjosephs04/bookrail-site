@@ -1,0 +1,56 @@
+<!-- Legal name, email, and dates come from site.config. Edit that file, not the repeated phrases. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#34483D">
+  <title><!--# echo var="app_name" --></title>
+  <meta name="description" content="Bookrail is a bookshelf and reading tracker for iOS and Android. Privacy policy, terms of use, and support.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="bar">
+      <a class="wordmark" href="/"><!--# echo var="app_name" --></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="/support">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="home">
+    <svg class="books" viewBox="0 0 132 78" width="132" height="78" aria-hidden="true">
+      <rect x="8" y="20" width="22" height="46" rx="2" fill="#34483D"/>
+      <rect x="34" y="10" width="18" height="56" rx="2" fill="#96765A"/>
+      <rect x="56" y="24" width="26" height="42" rx="2" fill="#D5B7AE"/>
+      <rect x="86" y="14" width="20" height="52" rx="2" fill="#34483D"/>
+      <rect x="12" y="28" width="14" height="2" fill="#F5F0E6" opacity="0.85"/>
+      <rect x="90" y="24" width="12" height="2" fill="#D5B7AE"/>
+      <rect x="4" y="66" width="118" height="4" rx="1.5" fill="#292824" opacity="0.85"/>
+    </svg>
+    <p class="eyebrow">iOS and Android</p>
+    <h1><!--# echo var="app_name" --></h1>
+    <p class="tagline"><!--# echo var="tagline" --></p>
+    <p class="lede">A bookshelf and reading tracker. The policies for the app live here.</p>
+    <ul class="home-links">
+      <li><a href="/privacy">Privacy</a></li>
+      <li><a href="/terms">Terms</a></li>
+      <li><a href="/support">Support</a></li>
+    </ul>
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <p><!--# echo var="legal_entity" --></p>
+      <p><a href="mailto:<!--# echo var="contact_email" -->"><!--# echo var="contact_email" --></a></p>
+    </div>
+  </footer>
+</body>
+</html>

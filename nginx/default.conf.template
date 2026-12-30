@@ -1,0 +1,53 @@
+# Cloud Run sets PORT. The image entrypoint substitutes only that variable
+# (NGINX_ENVSUBST_FILTER in the Dockerfile), so $uri and the other nginx
+# variables below are left alone.
+# Legal names, the contact email, and dates live in /etc/nginx/site.config.
+
+server {
+    include /etc/nginx/site.config;
+
+    listen ${PORT};
+    server_name _;
+
+    root /usr/share/nginx/html;
+    index index.html;
+
+    server_tokens off;
+    charset utf-8;
+    absolute_redirect off;
+    port_in_redirect off;
+
+    gzip on;
+    gzip_vary on;
+    gzip_proxied any;
+    gzip_comp_level 5;
+    gzip_min_length 256;
+    gzip_types text/css text/plain application/javascript application/json image/svg+xml application/xml;
+
+    ssi on;
+
+    include /etc/nginx/security-headers.conf;
+
+    # /privacy/ -> /privacy, and the Location header stays relative so it
+    # survives Cloud Run's proxy (the container port is not the public port).
+    rewrite ^/(.+)/$ /$1 permanent;
+
+    location / {
+        try_files $uri $uri.html $uri/ =404;
+        expires 5m;
+    }
+
+    location ~* \.(?:css|svg|png|jpe?g|webp|ico|woff2)$ {
+        try_files $uri =404;
+        expires 1d;
+        access_log off;
+    }
+
+    error_page 404 =404 /404.html;
+
+    location = /404.html {
+        internal;
+        include /etc/nginx/security-headers.conf;
+        add_header Cache-Control "no-store" always;
+    }
+}

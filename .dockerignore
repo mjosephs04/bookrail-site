@@ -1,0 +1,5 @@
+.git
+.gcloudignore
+**/.DS_Store
+*.md
+*.zip

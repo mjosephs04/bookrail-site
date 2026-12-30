@@ -1,0 +1,92 @@
+<!-- Legal name, email, and dates come from site.config. Edit that file, not the repeated phrases. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#34483D">
+  <title>Support · <!--# echo var="app_name" --></title>
+  <meta name="description" content="Support for Bookrail: delete your account, restore purchases, cancel a subscription, or import from Goodreads.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="bar">
+      <a class="wordmark" href="/"><!--# echo var="app_name" --></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="/support" aria-current="page">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="prose">
+    <header class="page-intro">
+      <p class="eyebrow">Help</p>
+      <h1>Support</h1>
+      <p class="effective">We read every note sent to the address below.</p>
+    </header>
+
+    <section class="contact-card">
+      <h2>Email us</h2>
+      <p><a class="email" href="mailto:<!--# echo var="contact_email" -->"><!--# echo var="contact_email" --></a></p>
+      <p>Use this address for app help, privacy requests, and account deletion. <!--# echo var="legal_entity" --> publishes <!--# echo var="app_name" -->.</p>
+      <p><!--# echo var="postal_address" --><br><!--# echo var="phone" --></p>
+    </section>
+
+    <h2>Common questions</h2>
+
+    <details>
+      <summary>How do I delete my account?</summary>
+      <p>In the app, open <!--# echo var="deletion_path" -->. That removes the account and the shelves, progress, and notes stored with it. We finish deletion within <!--# echo var="deletion_window" -->.</p>
+      <p>You can also email <a href="mailto:<!--# echo var="contact_email" -->?subject=Delete%20my%20Bookrail%20account"><!--# echo var="contact_email" --></a> from the address on the account and ask us to delete it. Write from that address so we can tell the request is yours.</p>
+      <p>Removing the app from your phone does not delete data on our servers. Deleting the account also does not cancel an Apple or Google subscription. Cancel the subscription separately, or the store can bill you again. The full explanation is in the <a href="/privacy#deletion">privacy policy</a>.</p>
+    </details>
+
+    <details>
+      <summary>How do I restore purchases?</summary>
+      <p>Install <!--# echo var="app_name" -->, sign in, and open <!--# echo var="restore_path" -->. Use the same Apple ID or Google account you subscribed with, and be online when you tap restore.</p>
+      <p>If the subscription still does not appear, email <a href="mailto:<!--# echo var="contact_email" -->"><!--# echo var="contact_email" --></a> with the store you used (Apple or Google) and the approximate purchase date. Do not send a full card number. A store order number helps if you have it.</p>
+    </details>
+
+    <details>
+      <summary>How do I cancel a subscription?</summary>
+      <p><!--# echo var="app_name" --> subscriptions are auto-renewing and are billed by Apple or Google. Cancel in the store at least 24 hours before the period (or a free trial) ends. You keep access until the end of the time you already paid for.</p>
+      <ul>
+        <li><strong>iPhone or iPad:</strong> open Settings, tap your name, tap Subscriptions, tap <!--# echo var="app_name" -->, then tap Cancel.</li>
+        <li><strong>Android:</strong> open the Google Play Store, tap your profile, tap Payments and subscriptions, tap Subscriptions, tap <!--# echo var="app_name" -->, then tap Cancel.</li>
+      </ul>
+      <p>The subscription screen in the app opens those same store settings when Apple or Google provides the link. Deleting the app, or deleting your <!--# echo var="app_name" --> account, does not cancel the subscription. Refunds are requested from Apple or Google. More detail is in the <a href="/terms#subscriptions">terms of use</a>.</p>
+    </details>
+
+    <details>
+      <summary>How do I import from Goodreads?</summary>
+      <ol>
+        <li>On Goodreads, open My Books, then Import and export, then Export Library. Goodreads downloads a CSV or emails you one. If the button has moved, export a CSV of your library from your Goodreads account tools.</li>
+        <li>In <!--# echo var="app_name" -->, open <!--# echo var="import_path" -->, and choose that CSV.</li>
+        <li>Check the result. Import copies the books and reading status in the file you chose. It does not keep syncing with Goodreads, and it does not move your Goodreads login. Goodreads is a separate service.</li>
+      </ol>
+      <p>If the import fails, email <a href="mailto:<!--# echo var="contact_email" -->"><!--# echo var="contact_email" --></a> and describe what you saw. You do not need to attach the whole file unless we ask. If you do send a sample, the header row and one example line are enough.</p>
+    </details>
+
+    <h2>Policies</h2>
+    <ul>
+      <li><a href="/privacy">Privacy Policy</a></li>
+      <li><a href="/terms">Terms of Use</a></li>
+    </ul>
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <p><!--# echo var="legal_entity" --></p>
+      <p><a href="mailto:<!--# echo var="contact_email" -->"><!--# echo var="contact_email" --></a></p>
+      <p class="footer-meta">Policies effective <!--# echo var="effective_date" -->.</p>
+    </div>
+  </footer>
+</body>
+</html>
